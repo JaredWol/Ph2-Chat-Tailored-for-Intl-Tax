@@ -1,0 +1,67 @@
+﻿# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging
+build/
+dist/
+.eggs/
+*.egg-info/
+.wheels/
+*.egg
+
+# Virtual envs & env files
+.venv/
+venv/
+env/
+.env
+.env.*
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tests / coverage / caches
+.tox/
+.nox/
+.coverage*
+.cache/
+.pytest_cache/
+.mypy_cache/
+.pytype/
+.pyre/
+
+# Logs
+*.log
+logs/
+
+# IDE & OS cruft
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Data & outputs (keep a small sample elsewhere)
+data/
+datasets/
+outputs/
+checkpoints/
+
+# Models / large binaries
+models/
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.h5
+*.onnx
+*.pb
+*.tflite
+
+# Node / Tauri (if present)
+node_modules/
+# (keep lock files committed if you have a JS subproject)
+# Rust target
+target/

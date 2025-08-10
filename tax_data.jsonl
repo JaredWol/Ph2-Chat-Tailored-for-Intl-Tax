@@ -1,0 +1,31 @@
+{"prompt":"What is the purpose of tax treaties between countries?","response":"Tax treaties prevent double taxation and encourage cross-border investment by allocating taxing rights between the treaty partners."}
+{"prompt":"What does OECD BEPS stand for and why does it matter?","response":"BEPS stands for Base Erosion and Profit Shifting; it’s an OECD initiative to limit profit-shifting strategies that erode tax bases globally."}
+{"prompt":"What is the general rule for transfer pricing?","response":"Transfer pricing rules require that intercompany transactions be priced at arm’s length—that is, as if between unrelated parties."}
+{"prompt":"How does FATCA affect U.S. citizens living abroad?","response":"Under FATCA, foreign financial institutions must report U.S. account holders to the IRS, and U.S. citizens must report foreign accounts and pay any U.S. tax due."}
+{"prompt":"What is the Common Reporting Standard (CRS)?","response":"CRS is an OECD standard for automatic exchange of financial account information between participating jurisdictions to combat tax evasion."}
+{"prompt":"Explain the GILTI regime.","response":"GILTI (Global Intangible Low-Taxed Income) taxes U.S. shareholders on certain foreign earnings exceeding a routine return, to discourage profit-shifting to low-tax jurisdictions."}
+{"prompt":"What is a ‘Limitation on Benefits’ clause in a tax treaty?","response":"It restricts treaty benefits to qualifying residents—preventing treaty shopping by third-country entities."}
+{"prompt":"How do you calculate the arm’s-length price?","response":"You compare comparable uncontrolled transactions or apply methods like CUP, resale price, or cost-plus to set an arm’s-length price."}
+{"prompt":"What form do U.S. taxpayers use to report foreign bank accounts?","response":"They use FinCEN Form 114 (FBAR) to report foreign accounts exceeding $10,000 aggregate at any time during the year."}
+{"prompt":"What is the purpose of an Advance Pricing Agreement (APA)?","response":"An APA pre-agrees with tax authorities on transfer pricing methodology for future intercompany transactions, providing certainty and avoiding disputes."}
+{"prompt":"What is the withholding rate on dividends under the U.S.–UK treaty?","response":"Generally 15% for portfolio dividends, 0% for beneficial owners holding at least 10% of voting stock—subject to conditions."}
+{"prompt":"Define ‘Permanent Establishment’ for treaty purposes.","response":"A fixed place of business through which the business of an enterprise is wholly or partly carried on, triggering taxing rights in that jurisdiction."}
+{"prompt":"What is the purpose of Form 5471?","response":"U.S. persons use Form 5471 to report ownership and financial data of certain foreign corporations to the IRS."}
+{"prompt":"Explain the OECD’s Multilateral Instrument (MLI).","response":"The MLI modifies existing tax treaties to implement BEPS measures without renegotiating each treaty bilaterally."}
+{"prompt":"How are royalties taxed under most treaties?","response":"Royalties are typically subject to a reduced withholding rate (e.g., 5–10%) compared to domestic rates, depending on treaty terms."}
+{"prompt":"What is the Parent-Subsidiary Directive in the EU?","response":"It eliminates withholding tax on dividends paid between EU parent companies and subsidiaries in other member states."}
+{"prompt":"How do controlled foreign corporations (CFC) rules work?","response":"CFC rules attribute certain types of passive income earned by foreign subsidiaries back to domestic shareholders for current taxation."}
+{"prompt":"What is the U.S. BEAT tax?","response":"BEAT (Base Erosion and Anti-Abuse Tax) imposes a minimum tax on large U.S. corporations with significant deductible payments to foreign related parties."}
+{"prompt":"Describe the ‘arm’s-length principle’.","response":"It’s the standard that related-party transactions must be conducted as if the parties were independent, to ensure fair taxable income allocation."}
+{"prompt":"What does CRS define as a ‘reportable person’?","response":"A reportable person is a financial institution’s account holder who is a tax resident in another CRS jurisdiction."}
+{"prompt":"What is the role of the competent authority in treaties?","response":"They resolve disputes, interpret treaty provisions, and negotiate mutual agreements between tax administrations."}
+{"prompt":"How does VAT treatment differ for cross-border services in the EU?","response":"Generally, B2B services are taxed at the recipient’s place of business under the reverse-charge mechanism."}
+{"prompt":"What is the effect of treaty override?","response":"A jurisdiction may enact domestic law that overrides treaty provisions, but this can lead to double taxation unless amended by treaty partners."}
+{"prompt":"Explain the arm’s-length range.","response":"It’s the span of prices or margins from comparable transactions that represent arm’s-length outcomes."}
+{"prompt":"What is the purpose of OECD Transfer Pricing Guidelines?","response":"They provide detailed methods and documentation requirements for applying the arm’s-length principle worldwide."}
+{"prompt":"How are capital gains taxed under the U.S.–Canada treaty?","response":"Generally, gains on personal property are taxed only in the seller’s residence state, with limited exceptions for real property."}
+{"prompt":"What is the Model Tax Convention?","response":"It’s the OECD’s template for bilateral tax treaties, serving as the basis for most modern treaties."}
+{"prompt":"Describe the use of Form 1116.","response":"U.S. taxpayers use Form 1116 to claim credits for foreign taxes paid, reducing U.S. tax liability on the same income."}
+{"prompt":"How does dividend income get treated under FATCA?","response":"Dividend payers must withhold 30% on payments to non-compliant foreign entities unless a valid GIIN is provided."}
+{"prompt":"What is the Pillar Two Global Minimum Tax?","response":"An OECD initiative requiring large multinational groups to pay a minimum effective tax rate (15%) regardless of where they operate."}
+{"prompt":"Explain the ‘country-by-country report’.","response":"Multinationals must file reports showing allocation of income, taxes paid, and economic activity by jurisdiction to tax authorities."}
